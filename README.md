@@ -5,8 +5,7 @@
   <img src="https://img.shields.io/badge/OpenAI_Compatible-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Compatible" />
 </p>
 
-<h1 align="center">⚡ GemBridge</h1>
-<h3 align="center">Google Cloud Vertex AI Gemini → OpenAI API 适配网关</h3>
+<h1 align="center">GemBridge- Google Cloud Vertex AI Gemini → OpenAI API 适配网关</h1>
 
 <p align="center">
   <strong>🚀 一行代码，让你的 OpenAI 应用无缝切换到 Google Gemini</strong>
